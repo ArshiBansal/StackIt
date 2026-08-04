@@ -237,7 +237,7 @@ const LandingPage = () => {
               <h4 className="font-semibold mb-4">Support</h4>
               <ul className="space-y-2 text-navy-300">
                 <li><Link to="/help" className="hover:text-white transition-colors">Help Center</Link></li>
-                <li><Link to="/contact" className="hover:text-white transition-colors">Contact Us</Link></li>
+                <li><Link to="/ContactUs" className="hover:text-white transition-colors">Contact Us</Link></li>
                 <li><Link to="/feedback" className="hover:text-white transition-colors">Feedback</Link></li>
               </ul>
             </div>
